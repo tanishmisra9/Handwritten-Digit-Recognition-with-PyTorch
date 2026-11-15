@@ -1,4 +1,6 @@
-# Handwritten Digit Recognition with PyTorch
+# MNIST Digit Classifier
+
+![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 
 A Convolutional Neural Network (CNN) built with PyTorch to classify handwritten digits from the MNIST dataset. This project features a modular codebase organized for readability and reusability, achieving 98% accuracy on the test set.
 
